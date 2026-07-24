@@ -8,6 +8,7 @@
     "test:mvp-evidence": "node --test tests/mvp_evidence.test.mjs tests/mvp_workflow_evidence.test.mjs",
     "verify": "bash scripts/verify.sh",
     "verify:ci": "CSA_VERIFY_SKIP_BICEP=1 bash scripts/verify.sh",
+    "eval:harness:check": "node scripts/eval_harness_check.mjs",
     "eval:mvp": "node scripts/mvp_agent_eval.mjs",
     "eval:mvp:scorecard": "node scripts/mvp_scorecard_merge.mjs",
     "eval:waza:check": "scripts/waza_eval.sh check",
